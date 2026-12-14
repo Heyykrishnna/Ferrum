@@ -1,4 +1,4 @@
-FROM rust:1.100.0-trixie AS verification-base
+FROM rust:1.100.1-trixie AS verification-base
 
 WORKDIR /workspace
 
